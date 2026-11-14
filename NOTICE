@@ -1,0 +1,24 @@
+bhed
+Copyright (c) hitl-systems
+
+This product includes material derived from Mirage, a model published by
+Cactus Compute at https://huggingface.co/Cactus-Compute/mirage and licensed
+under the Apache License, Version 2.0. The full text of that licence is in
+the file LICENSE-APACHE-MIRAGE. The copyright and attribution notices of the
+original work are retained as published by its licensor.
+
+CHANGES: The model weights in the bhed file (.cact) have been modified from
+the Mirage weights. The model architecture and the Cactus runtime interface
+are those of Mirage.
+
+The modified weights are made available under the Creative Commons
+Attribution-NonCommercial-ShareAlike 4.0 International licence (CC BY-NC-SA
+4.0); the full text is in the file LICENSE. The Mirage material itself remains
+available from its licensor under the Apache License, Version 2.0.
+
+The Cactus engine (https://github.com/cactus-compute/cactus) is licensed
+under the Apache License, Version 2.0 by its licensors and is not part of
+this distribution.
+
+THE MODEL IS PROVIDED "AS IS", WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND,
+as set out in the licences named above.
